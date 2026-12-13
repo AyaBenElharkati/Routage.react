@@ -6,9 +6,9 @@
 ![Acceuil Page](img/Acceuil.png)
 
 ### 2.User1
-![User1 Page](img/User1.png)
+![User1 Page](img/user1.png)
 
 ### 3.User2
-![User2 Page](img/User2.png)
+![User2 Page](img/user2.png)
 
 
